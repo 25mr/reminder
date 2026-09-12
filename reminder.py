@@ -13,7 +13,7 @@ SERVICES = [
     {"name": "S-D Renewal", "expiry": "01-28"},
     {"name": "I-S Renewal", "expiry": "09-10"},
     {"name": "I-S Renewal", "expiry": "03-10"},
-    {"name": "Azon Renewal", "expiry": "09-13"},
+    {"name": "Azon Renewal", "expiry": "10-08"},
     {"name": "PageCrawl keepalive", "expiry": "07-16"},
     {"name": "PageCrawl keepalive", "expiry": "10-16"},
     {"name": "PageCrawl keepalive", "expiry": "01-16"},
@@ -121,7 +121,7 @@ def main():
             </div>
             
             <div style="background-color: #f8fafc; padding: 15px; text-align: center; border-top: 1px solid #e2e8f0;">
-                <p style="margin: 0; color: #64748b; font-size: 12px;">This is a secure automated alert generated via Codeberg CI.</p>
+                <p style="margin: 0; color: #64748b; font-size: 12px;">This is a secure automated alert generated via GitHub CI.</p>
             </div>
         </div>
     </body>
