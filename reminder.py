@@ -9,15 +9,26 @@ from datetime import datetime, timezone, timedelta
 SERVICES = [
     {"name": "Lyb Renewal", "expiry": "05-27"},
     {"name": "DigitalPlat, sryze, de5, isroot.in Renewal", "expiry": "07-18"},
-    {"name": "S-D Renewal", "expiry": "07-28"},
-    {"name": "S-D Renewal", "expiry": "01-28"},
-    {"name": "I-S Renewal", "expiry": "09-10"},
-    {"name": "I-S Renewal", "expiry": "03-10"},
-    {"name": "Azon Renewal", "expiry": "10-08"},
-    {"name": "PageCrawl keepalive", "expiry": "07-16"},
-    {"name": "PageCrawl keepalive", "expiry": "10-16"},
-    {"name": "PageCrawl keepalive", "expiry": "01-16"},
-    {"name": "PageCrawl keepalive", "expiry": "04-16"},
+    {"name": "S-Digital Renewal", "expiry": "07-28"},
+    {"name": "S-Digital Renewal", "expiry": "01-28"},
+    {"name": "I-Server Renewal", "expiry": "09-10"},
+    {"name": "I-Server Renewal", "expiry": "03-10"},
+    {"name": "A-Zon Renewal", "expiry": "01-08"},
+    {"name": "A-Zon Renewal", "expiry": "02-08"},
+    {"name": "A-Zon Renewal", "expiry": "03-08"},
+    {"name": "A-Zon Renewal", "expiry": "04-08"},
+    {"name": "A-Zon Renewal", "expiry": "05-08"},
+    {"name": "A-Zon Renewal", "expiry": "06-08"},
+    {"name": "A-Zon Renewal", "expiry": "07-08"},
+    {"name": "A-Zon Renewal", "expiry": "08-08"},
+    {"name": "A-Zon Renewal", "expiry": "09-08"},
+    {"name": "A-Zon Renewal", "expiry": "10-08"},
+    {"name": "A-Zon Renewal", "expiry": "11-08"},
+    {"name": "A-Zon Renewal", "expiry": "12-08"},
+    {"name": "PageCrawl, HetrixTools", "expiry": "01-03"},
+    {"name": "PageCrawl, HetrixTools", "expiry": "04-03"},
+    {"name": "PageCrawl, HetrixTools", "expiry": "07-03"},
+    {"name": "PageCrawl, HetrixTools", "expiry": "10-03"},
     {"name": "data.bls.gov/registrationEngine", "expiry": "06-11"},
 ]
 
@@ -79,7 +90,7 @@ def main():
     mail_to = os.getenv('MAIL_TO')
 
     if not all([api_key, mail_from, mail_to]):
-        print("  [Error] 环境变量缺失！请检查 Codeberg Secrets。")
+        print("  [Error] 环境变量缺失！请检查 Secrets。")
         exit(1)
 
     # 5. 动态生成美观的 HTML 邮件内容
