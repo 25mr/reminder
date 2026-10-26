@@ -7,24 +7,12 @@ from datetime import datetime, timezone, timedelta
 
 # 1. 你的服务列表 (格式: MM-DD)
 SERVICES = [
-    {"name": "Lyb Renewal", "expiry": "05-27"},
+    {"name": "Lybn Renewal", "expiry": "05-27"},
     {"name": "DigitalPlat, sryze, de5, isroot.in Renewal", "expiry": "07-18"},
-    {"name": "S-Digital Renewal", "expiry": "07-28"},
-    {"name": "S-Digital Renewal", "expiry": "01-28"},
+    {"name": "Data Renewal", "expiry": "11-26"},
+    {"name": "Data Renewal", "expiry": "05-26"},
     {"name": "I-Server Renewal", "expiry": "09-10"},
     {"name": "I-Server Renewal", "expiry": "03-10"},
-    {"name": "A-Zon Renewal", "expiry": "01-08"},
-    {"name": "A-Zon Renewal", "expiry": "02-08"},
-    {"name": "A-Zon Renewal", "expiry": "03-08"},
-    {"name": "A-Zon Renewal", "expiry": "04-08"},
-    {"name": "A-Zon Renewal", "expiry": "05-08"},
-    {"name": "A-Zon Renewal", "expiry": "06-08"},
-    {"name": "A-Zon Renewal", "expiry": "07-08"},
-    {"name": "A-Zon Renewal", "expiry": "08-08"},
-    {"name": "A-Zon Renewal", "expiry": "09-08"},
-    {"name": "A-Zon Renewal", "expiry": "10-08"},
-    {"name": "A-Zon Renewal", "expiry": "11-08"},
-    {"name": "A-Zon Renewal", "expiry": "12-08"},
     {"name": "PageCrawl, HetrixTools", "expiry": "01-03"},
     {"name": "PageCrawl, HetrixTools", "expiry": "04-03"},
     {"name": "PageCrawl, HetrixTools", "expiry": "07-03"},
@@ -33,7 +21,7 @@ SERVICES = [
 ]
 
 # 2. 提前几天提醒？ (例如设为 [1, 3] 表示提前3天发一封，提前1天再发一封)
-REMIND_DAYS_BEFORE = [1, 3, 5, 7, 9] 
+REMIND_DAYS_BEFORE = [1, 3, 5, 7]
 
 # ==========================================
 
