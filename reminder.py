@@ -7,12 +7,12 @@ from datetime import datetime, timezone, timedelta
 
 # 1. 你的服务列表 (格式: MM-DD)
 SERVICES = [
-    {"name": "Lybn Renewal", "expiry": "05-27"},
-    {"name": "DigitalPlat, sryze, de5, isroot.in Renewal", "expiry": "07-18"},
-    {"name": "Data Renewal", "expiry": "11-26"},
-    {"name": "Data Renewal", "expiry": "05-26"},
-    {"name": "I-Server Renewal", "expiry": "09-10"},
-    {"name": "I-Server Renewal", "expiry": "03-10"},
+    {"name": "Lybn Renewal", "expiry": "05-25"},
+    {"name": "DigitalPlat, sryze, de5, isroot.in Renewal", "expiry": "07-16"},
+    {"name": "Data Renewal", "expiry": "11-25"},
+    {"name": "Data Renewal", "expiry": "05-25"},
+    {"name": "I-Server Renewal", "expiry": "09-09"},
+    {"name": "I-Server Renewal", "expiry": "03-09"},
     {"name": "PageCrawl, HetrixTools", "expiry": "01-03"},
     {"name": "PageCrawl, HetrixTools", "expiry": "04-03"},
     {"name": "PageCrawl, HetrixTools", "expiry": "07-03"},
